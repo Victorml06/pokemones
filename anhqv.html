@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador ANHQV</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Explorador ANHQV<span>ANHQV</span></h1>
+        <p>Encuentra información sobre los vecinos de Desengaño 21.</p>
+    </header>
+
+    <main>
+        <section id="search-section">
+            <h2>Busca un Vecino (slug)</h2>
+            <input type="text" id="character-input" placeholder="Ej. juan-cuesta">
+            <button id="search-btn">Buscar</button>
+        </section>
+
+        <section id="type-search-section">
+            <h2>Busca capítulos por temporada</h2>
+            <input type="text" id="season-input" placeholder="Escribe el número de temporada (ej. 1)">
+            <button id="filter-btn">Buscar</button>
+        </section>
+
+        <section id="result-section" class="hidden">
+            <h2>Información del Personaje</h2>
+            <div id="character-data">
+                <!-- Aquí se mostrará la información del personaje -->
+            </div>
+        </section>
+
+        <section id="collection-section" class="hidden">
+            <h2>Mis Vecinos Favoritos</h2>
+            <div id="collection-list">
+                <!-- Aquí se mostrarán los personajes capturados -->
+            </div>
+            <button id="view-collection-btn">Ver mis vecinos</button>
+
+        </section>
+
+    </main>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="appAnhqv.js"></script>
+</body>
+
+</html>
